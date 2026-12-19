@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c55">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Nossa Tarde">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <title>Nossa Tarde</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="./Nossa_Tarde_180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./Nossa_Tarde_192.png">
+  <link rel="manifest" href="./manifest.json">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(145deg, #071a38, #123d80);
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 24px;
+    }
+
+    main {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .logo {
+      width: 85%;
+      max-width: 320px;
+      border-radius: 22%;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      line-height: 1.5;
+    }
+
+    .acessar {
+      display: block;
+      background: #ffcc00;
+      color: #102c55;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      margin-top: 24px;
+    }
+
+    .orientacao {
+      font-size: 13px;
+      color: #dce8ff;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <img class="logo"
+         src="./Nossa_Tarde_512.png"
+         alt="Nossa Tarde">
+
+    <h1>Nossa Tarde 2027</h1>
+
+    <p>Gestão e integração pedagógica</p>
+
+    <a class="acessar"
+       href="https://script.google.com/a/macros/educacao.mg.gov.br/s/AKfycbxpjz3o5xIo2h9GyDJj6QOqf5srJWGbWUgexuj-RbOk8aPxAyG73KmPGdfUyhGwow3sRQ/exec">
+       Acessar aplicativo
+    </a>
+
+    <p class="orientacao">
+      Acesso exclusivo aos profissionais autorizados.
+      Utilize sua conta institucional.
+    </p>
+  </main>
+</body>
+</html>
